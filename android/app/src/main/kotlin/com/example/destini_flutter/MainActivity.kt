@@ -1,4 +1,4 @@
-package com.example.destini_flutter
+package tech.craftcoding.destini_flutter
 
 import io.flutter.embedding.android.FlutterActivity
 
